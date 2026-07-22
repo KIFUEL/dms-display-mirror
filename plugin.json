@@ -1,0 +1,17 @@
+{
+  "id": "dmsDisplayMirror",
+  "name": "Display Mirror & Niri Manager",
+  "description": "Gestor rápido de pantallas para Niri desde la barra superior",
+  "version": "1.1.0",
+  "author": "jfchenier & kifuel",
+  "icon": "screen_share",
+  "type": "widget",
+  "firstParty": false,
+  "component": "./DankDisplayMirrorWidget.qml",
+  "settings": "./DankDisplayMirrorSettings.qml",
+  "permissions": [
+    "settings_read",
+    "settings_write",
+    "process"
+  ]
+}
